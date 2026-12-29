@@ -34,7 +34,7 @@ export function BuildGallery({ selectedId, onInspect }: BuildGalleryProps) {
                   aria-pressed={active}
                   onClick={() => setFilter(option.value)}
                   className={cn(
-                    'rounded px-4 py-2 font-headline text-label-lg tracking-wider uppercase transition-colors',
+                    'cursor-pointer rounded px-4 py-2 font-headline text-label-lg tracking-wider uppercase transition-colors',
                     active
                       ? 'bg-terracotta text-on-terracotta'
                       : 'border border-charcoal-border bg-charcoal-elevated text-charcoal-muted hover:text-on-charcoal',
@@ -80,7 +80,7 @@ export function BuildGallery({ selectedId, onInspect }: BuildGalleryProps) {
                 <button
                   type="button"
                   onClick={() => onInspect(build)}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded border border-charcoal-border bg-charcoal px-4 py-2.5 font-headline text-label-lg tracking-wider text-on-charcoal uppercase transition-colors hover:border-terracotta"
+                  className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded border border-charcoal-border bg-charcoal px-4 py-2.5 font-headline text-label-lg tracking-wider text-on-charcoal uppercase transition-colors hover:border-terracotta"
                 >
                   {build.id === selectedId ? 'Fiche affichée' : 'Voir la fiche technique'}
                 </button>

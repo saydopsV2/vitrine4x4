@@ -48,7 +48,7 @@ export function SpecializedWork() {
                   onClick={() => setActiveId(category.id)}
                   onKeyDown={(event) => handleKeyDown(event, index)}
                   className={cn(
-                    'rounded px-4 py-2.5 font-headline text-label-lg tracking-wider uppercase transition-colors',
+                    'cursor-pointer rounded px-4 py-2.5 font-headline text-label-lg tracking-wider uppercase transition-colors',
                     selected
                       ? 'bg-terracotta text-on-terracotta'
                       : 'border border-charcoal-border bg-charcoal-elevated text-charcoal-muted hover:text-on-charcoal',

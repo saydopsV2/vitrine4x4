@@ -7,7 +7,7 @@ export type ButtonVariant = 'primary' | 'secondary' | 'outline-sand' | 'surface'
 export type ButtonSize = 'sm' | 'md'
 
 const BASE =
-  'inline-flex items-center justify-center gap-2 rounded font-headline text-label-lg uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta disabled:cursor-not-allowed disabled:opacity-60'
+  'inline-flex cursor-pointer items-center justify-center gap-2 rounded font-headline text-label-lg uppercase tracking-wider transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta disabled:cursor-not-allowed disabled:opacity-60'
 
 const VARIANTS: Record<ButtonVariant, string> = {
   primary: 'bg-terracotta text-on-terracotta hover:bg-terracotta-hover',

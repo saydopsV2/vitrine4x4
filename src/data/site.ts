@@ -18,10 +18,13 @@ export const site = {
   phone: '04 78 05 01 94',
   phoneHref: 'tel:+33478050194',
   address: {
-    line1: "6 rue de l'Atelier, ZA des Bruyères",
-    line2: '69530 Brignais, France',
+    line1: '6 chemin de Lucante',
+    line2: '32000 Auch, France',
   },
-  coordinates: '45.6700° N, 4.7400° E',
+  coordinates: {
+    latitude: 43.6696548,
+    longitude: 0.6029642,
+  },
   hours: [
     { days: 'Lun – Ven', hours: '08:00 – 18:00' },
     { days: 'Sam', hours: '09:00 – 12:00', note: 'Sur rendez-vous' },
