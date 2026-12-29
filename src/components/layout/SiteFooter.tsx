@@ -35,20 +35,20 @@ export function SiteFooter() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <a
-            href={site.socials[0].href}
+          <Link
+            to={site.socials[0].href}
             aria-label="Instagram"
             className="flex h-9 w-9 items-center justify-center rounded border border-charcoal-border bg-charcoal-elevated text-charcoal-muted transition-colors hover:border-terracotta hover:text-terracotta"
           >
             <Instagram className="h-4 w-4" aria-hidden="true" />
-          </a>
-          <a
-            href={site.socials[1].href}
+          </Link>
+          <Link
+            to={site.socials[1].href}
             aria-label="YouTube"
             className="flex h-9 w-9 items-center justify-center rounded border border-charcoal-border bg-charcoal-elevated text-charcoal-muted transition-colors hover:border-terracotta hover:text-terracotta"
           >
             <Youtube className="h-4 w-4" aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </Container>
     </footer>

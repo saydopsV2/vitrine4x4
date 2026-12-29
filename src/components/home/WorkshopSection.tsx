@@ -1,7 +1,7 @@
 import { ReceiptText, ShieldCheck } from 'lucide-react'
 import { Container } from '../ui/Container'
 
-const WORKSHOP_IMAGE = '/images/workshop.jpg'
+const WORKSHOP_IMAGE = `${import.meta.env.BASE_URL}images/workshop.jpg`
 
 const features = [
   {

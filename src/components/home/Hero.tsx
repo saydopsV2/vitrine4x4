@@ -3,7 +3,7 @@ import { Container } from '../ui/Container'
 import { Button } from '../ui/Button'
 import { seriesLine } from '../../data/site'
 
-const HERO_IMAGE = '/images/hero.jpg'
+const HERO_IMAGE = `${import.meta.env.BASE_URL}images/hero.jpg`
 
 export function Hero() {
   return (

@@ -33,6 +33,8 @@ export const buildFilters: { value: BuildFilter; label: string }[] = [
   { value: 'modern', label: 'Séries 100 / 200' },
 ]
 
+const buildImage = (file: string) => `${import.meta.env.BASE_URL}images/${file}`
+
 export const builds: Build[] = [
   {
     id: 'fj40',
@@ -44,7 +46,7 @@ export const builds: Build[] = [
       'Restauration complète sur tournebroche, châssis et caisse à nu, finition Dune Beige (416) d’origine. Chaque vis, écrou et patte de fixation a été zingué ou remplacé par de la quincaillerie Toyota OEM.',
     cardSummary:
       'Restauration sur tournebroche, 2F six cylindres préparé, boîte 5 vitesses et peinture Dune Beige.',
-    image: '/images/build-fj40.jpg',
+    image: buildImage('build-fj40.jpg'),
     imageAlt: 'Toyota Land Cruiser FJ40 restauré en Dune Beige',
     badge: 'SÉRIE 40 // RESTAURATION',
     specs: {
@@ -66,7 +68,7 @@ export const builds: Build[] = [
       'Break importé de l’Oregon, sans corrosion, équipé d’un 12H-T turbo diesel à injection directe peu kilométré, d’une boîte 5 vitesses refaite et de graphismes deux tons d’époque.',
     cardSummary:
       'Swap 12H-T turbo diesel à injection directe, bas de caisse restaurés et bandeau terracotta deux tons sur mesure.',
-    image: '/images/build-fj60.jpg',
+    image: buildImage('build-fj60.jpg'),
     imageAlt: 'Toyota Land Cruiser FJ60 rouge, break Heritage',
     badge: 'SÉRIE 60 // SWAP DIESEL',
     specs: {
@@ -88,7 +90,7 @@ export const builds: Build[] = [
       'Troop Carrier long châssis préparé pour plusieurs mois de désert en autonomie totale, avec carburant, eau et électricité 12 V redondants.',
     cardSummary:
       '1HZ turbo diesel, système lithium 300 Ah double batterie, ressorts paraboliques et galerie expédition.',
-    image: '/images/build-hzj78.jpg',
+    image: buildImage('build-hzj78.jpg'),
     imageAlt: 'Toyota Land Cruiser 78 Troop Carrier blanc préparé pour l’expédition',
     badge: 'SÉRIE 70 // EXPÉDITION',
     specs: {
@@ -110,7 +112,7 @@ export const builds: Build[] = [
       'Série 80 d’origine à triple blocage, reconstruit des ponts jusqu’au sommet : 1HD-FT 24 soupapes turbo diesel refait et suspension à ressorts avec amortisseurs à réservoir séparé.',
     cardSummary:
       '1HD-FT 24 soupapes refait, rehausse 76 mm à réservoirs séparés, blocages pneumatiques et porte-roue basculant.',
-    image: '/images/build-hdj80.jpg',
+    image: buildImage('build-hdj80.jpg'),
     imageAlt: 'Toyota Land Cruiser Série 80 sur un parcours tout-terrain rocheux',
     badge: 'SÉRIE 80 // TRIPLE BLOCAGE',
     specs: {
@@ -132,7 +134,7 @@ export const builds: Build[] = [
       'V8 2UZ-FE fortement kilométré remis à neuf : distribution, joint de vallée, suppression de la suspension hydraulique AHC et blindage lourd pour le désert.',
     cardSummary:
       'Suppression AHC au profit de combinés filtés, couple 4,88, blocages Eaton avant/arrière et plaques de protection sous caisse.',
-    image: '/images/build-uzj100.jpg',
+    image: buildImage('build-uzj100.jpg'),
     imageAlt: 'Toyota Land Cruiser Série 100 franchissant une dune de désert',
     badge: 'SÉRIE 100 // VOYAGE',
     specs: {
@@ -154,7 +156,7 @@ export const builds: Build[] = [
       'V8 bi-turbo diesel de grand voyage conçu pour le remorquage lourd et les pistes corruguées, avec PTAC certifié à 3 800 kg.',
     cardSummary:
       'Fiabilisation V8 bi-turbo diesel, rehausse PTAC homologuée, treuil dissimulé et préfiltre à carburant.',
-    image: '/images/build-vdj200.jpg',
+    image: buildImage('build-vdj200.jpg'),
     imageAlt: 'Toyota Land Cruiser Série 200 noir préparé pour le grand voyage',
     badge: 'SÉRIE 200 // PTAC MAJORÉ',
     specs: {
@@ -194,7 +196,7 @@ export const featuredBuilds: FeaturedBuild[] = [
     name: 'FJ40 1982  Restauration',
     summary:
       'Restauration complète sur tournebroche, 2F six cylindres préparé, boîte 5 vitesses et finition Dune Beige d’origine.',
-    image: '/images/build-fj40.jpg',
+    image: buildImage('build-fj40.jpg'),
     imageAlt: 'Toyota Land Cruiser FJ40 restauré en Dune Beige',
     wide: true,
     imageSize: 'lg',
@@ -206,7 +208,7 @@ export const featuredBuilds: FeaturedBuild[] = [
     name: 'HZJ78 Troopy  Expédition',
     summary:
       '1HZ turbo diesel, double batterie lithium 300 Ah, lames paraboliques et barres acier sur mesure.',
-    image: '/images/build-hzj78.jpg',
+    image: buildImage('build-hzj78.jpg'),
     imageAlt: 'Toyota Land Cruiser 78 Troop Carrier blanc préparé pour l’expédition',
     wide: false,
     imageSize: 'lg',
@@ -218,7 +220,7 @@ export const featuredBuilds: FeaturedBuild[] = [
     name: 'HDJ80  Préparation overland',
     summary:
       '1HD-FT 24 soupapes refait, rehausse 76 mm à réservoirs séparés, blocages pneumatiques et porte-roue basculant.',
-    image: '/images/build-hdj80.jpg',
+    image: buildImage('build-hdj80.jpg'),
     imageAlt: 'Toyota Land Cruiser Série 80 sur un parcours tout-terrain rocheux',
     wide: false,
     imageSize: 'sm',
@@ -231,7 +233,7 @@ export const featuredBuilds: FeaturedBuild[] = [
     name: 'VDJ200  Grand voyageur',
     summary:
       'Fiabilisation V8 bi-turbo diesel, rehausse de PTAC homologuée, treuil 5,4 t dissimulé et filtration carburant secondaire.',
-    image: '/images/build-vdj200.jpg',
+    image: buildImage('build-vdj200.jpg'),
     imageAlt: 'Toyota Land Cruiser Série 200 noir préparé pour le grand voyage',
     wide: true,
     imageSize: 'sm',
